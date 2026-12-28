@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=32&pause=1200&color=F3EBE0&center=true&vCenter=true&width=680&height=50&lines=Hi%2C+I'm+Mahmoud+Hussien;Software+Engineer+%7C+MERN+Stack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=32&pause=1200&color=F3EBE0&center=true&vCenter=true&width=680&height=50&lines=Hi%2C+I'm+Mahmoud+Hussein;Software+Engineer+%7C+MERN+Stack" alt="Typing SVG" />
 </div>
 
 <h3 align="center">
@@ -35,7 +35,7 @@
 ---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/mahmoud-hussien-481490243/" target="_blank">
+  <a href="https://www.linkedin.com/in/mahmoud-hussien-abdulhaliem/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=1E4D8C&logoColor=F3EBE0&style=for-the-badge" height="35" alt="linkedin" />
   </a>
   <a href="https://wa.me/+201026376434" target="_blank">
